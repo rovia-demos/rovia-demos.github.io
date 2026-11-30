@@ -16,11 +16,10 @@
 <meta property="og:description" content="Terrasses, murs, murets et gros œuvre à Marseille. Une équipe ponctuelle et sérieuse. 4,8/5 sur Google.">
 <meta property="og:image" content="og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" media="(min-width: 768px)" href="img/hero-1920.webp" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="100vw">
 <link rel="preload" as="image" media="(max-width: 767px)" href="img/hero-m-750.webp" imagesrcset="img/hero-m-750.webp 750w, img/hero-m-1080.webp 1080w" imagesizes="100vw">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,8 +43,8 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></symbol>
   <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M8 5l1.5-2h5L16 5"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
@@ -53,25 +52,27 @@
 
 <!-- ============ EN-TÊTE ============ -->
 <header class="top" id="top">
-  <a class="brand" href="#accueil" aria-label="Constantin Construction, retour en haut de page"><span translate="no">Constantin</span> <span class="brand__s" translate="no">Construction</span></a>
-  <nav class="nav" id="nav" aria-label="Navigation principale">
-    <a href="#savoir-faire">Savoir-faire</a>
-    <a href="#avant-apres">Avant / après</a>
-    <a href="#chantiers">Chantiers</a>
-    <a href="#avis">Avis</a>
-    <a href="#zone">Zone</a>
-    <a class="nav__devis" href="#devis">Demander un devis gratuit</a>
-    <a class="nav__tel" href="tel:+33624262454">06 24 26 24 54</a>
-  </nav>
-  <a class="top__tel" href="tel:+33624262454"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>06 24 26 24 54</span></a>
-  <a class="top__cta" href="#devis">Devis gratuit</a>
-  <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="burger__t">Menu</span><span class="burger__l" aria-hidden="true"></span></button>
+  <div class="top__in">
+    <a class="brand" href="#accueil" aria-label="Constantin Construction, retour en haut de page"><span class="brand__m" aria-hidden="true">CC</span><span class="brand__n" translate="no">Constantin<br>Construction</span></a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#savoir-faire">Savoir-faire</a>
+      <a href="#avant-apres">Avant / après</a>
+      <a href="#chantiers">Chantiers</a>
+      <a href="#avis">Avis</a>
+      <a href="#zone">Zone</a>
+      <a class="nav__devis" href="#devis">Demander un devis gratuit</a>
+      <a class="nav__tel" href="tel:+33624262454">06 24 26 24 54</a>
+    </nav>
+    <a class="top__tel" href="tel:+33624262454"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>06 24 26 24 54</span></a>
+    <a class="top__cta" href="#devis">Devis gratuit</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="burger__t">Menu</span><span class="burger__l" aria-hidden="true"></span></button>
+  </div>
 </header>
 
 <main id="contenu">
 
 <!-- ============ HERO ============ -->
-<!-- EXEMPLE – à remplacer : image et vidéo du hero d'illustration (terrasse en pierre, Marseille). À remplacer par un vrai chantier de Constantin Construction s'il en a une belle photo. -->
+<!-- EXEMPLE – à remplacer : image et vidéo du hero d'illustration. -->
 <section class="hero" id="accueil" aria-labelledby="h1">
   <div class="hero__media" aria-hidden="true">
     <picture>
@@ -82,8 +83,8 @@
   </div>
   <div class="hero__veil" aria-hidden="true"></div>
 
-  <div class="hero__in">
-    <h1 id="h1" class="hero__title"><span class="l1">Le bâti marseillais,</span> <em class="l2">solide pour des générations.</em></h1>
+  <div class="wrap hero__in">
+    <h1 id="h1" class="hero__title"><span class="ln"><span>Le bâti marseillais,</span></span> <span class="ln ln--2"><span>solide pour</span></span> <span class="ln ln--2"><span>des générations.</span></span></h1>
     <div class="hero__side">
       <p class="hero__sub">Terrasses, murs, clôtures, murets et gros œuvre à Marseille et alentours. Une équipe ponctuelle et sérieuse, menée par Lucas.</p>
       <div class="hero__ctas" id="hero-ctas">
@@ -93,16 +94,23 @@
       <a class="hero__note" href="#avis"><span class="star" aria-hidden="true">★</span> 4,8 sur Google · 6 avis</a>
     </div>
   </div>
-  <p class="hero__foot"><span>Constantin Construction · Maçonnerie · Marseille 12e</span><span>Lun – ven 8h – 17h30 · Sam 9h – 16h</span></p>
 </section>
+
+<!-- ============ BANDEAU ============ -->
+<div class="band" aria-hidden="true">
+  <div class="band__track">
+    <span>Terrasses</span><i></i><span>Murs &amp; murets</span><i></i><span>Clôtures</span><i></i><span>Gros œuvre</span><i></i><span>Rénovation</span><i></i><span>Marseille</span><i></i>
+    <span>Terrasses</span><i></i><span>Murs &amp; murets</span><i></i><span>Clôtures</span><i></i><span>Gros œuvre</span><i></i><span>Rénovation</span><i></i><span>Marseille</span><i></i>
+  </div>
+</div>
 
 <!-- ============ L'ENTREPRISE / POURQUOI NOUS ============ -->
 <section class="intro" id="entreprise" aria-labelledby="t-intro">
   <div class="wrap intro__grid">
-    <p class="intro__k">L'entreprise</p>
+    <p class="intro__k">L'entreprise · Marseille 12e</p>
     <div class="intro__main">
-      <h2 id="t-intro" class="intro__lead">Nous construisons pour le soleil, le mistral et les pentes de Marseille&nbsp;: <em>des ouvrages solides, et des chantiers menés avec sérieux.</em></h2>
-      <p class="intro__txt">Lucas et ses équipes réalisent vos terrasses, vos murs et murets, et les gros travaux de maçonnerie et de rénovation, depuis le 12e arrondissement de Marseille. Ce que nos clients retiennent tient en quatre mots.</p>
+      <h2 id="t-intro" class="intro__lead" data-words>Nous construisons pour le soleil, le mistral et les pentes de Marseille&nbsp;: des ouvrages solides, et des chantiers menés avec sérieux.</h2>
+      <p class="intro__txt">Lucas et ses équipes réalisent vos terrasses, vos murs et murets, et les gros travaux de maçonnerie et de rénovation. Ce que nos clients retiennent tient en quatre mots.</p>
     </div>
     <dl class="traits">
       <div class="trait reveal"><dt>Ponctuels</dt><dd><q>consciencieux, ponctuel, arrangeant</q><span>Adrien C.</span></dd></div>
@@ -113,36 +121,38 @@
   </div>
 </section>
 
-<!-- ============ SAVOIR-FAIRE ============ -->
-<!-- EXEMPLE – à remplacer : les 3 images de cette section sont des illustrations -->
+<!-- ============ SAVOIR-FAIRE (photos réelles) ============ -->
 <section class="sf" id="savoir-faire" aria-labelledby="t-sf">
   <div class="wrap">
     <h2 id="t-sf" class="sec-t">Trois savoir-faire, un même soin du détail.</h2>
 
-    <article class="sf__b" id="sf-terrasses">
-      <figure class="sf__img reveal"><img src="img/svc-terrasse-1200.webp" srcset="img/svc-terrasse-700.webp 700w, img/svc-terrasse-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 44vw" width="1200" height="1500" alt="Terrasse en dalles de pierre claire avec une marche à nez arrondi, au soleil couchant" loading="lazy" decoding="async"></figure>
+    <article class="sf__b sf__b--wide">
+      <figure class="sf__img"><img src="img/chantier-dalle-1600.webp" srcset="img/chantier-dalle-900.webp 900w, img/chantier-dalle-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 56vw" width="1600" height="1067" alt="Terrasse en béton coulée le long d'une maison, avec vue sur les collines, réalisée par Constantin Construction" loading="lazy" decoding="async"></figure>
       <div class="sf__txt">
+        <span class="sf__n" aria-hidden="true">Terrasses</span>
         <h3>Terrasses</h3>
-        <p>Dallage en pierre, terrasse béton, plage de piscine&nbsp;: une terrasse bien plane, bien drainée, posée pour vivre dehors la plus grande partie de l'année.</p>
+        <p>Dallage, terrasse béton, plage de piscine&nbsp;: une terrasse bien plane, bien drainée, posée pour vivre dehors la plus grande partie de l'année.</p>
         <blockquote class="sf__q"><p>«&nbsp;Très contente des travaux effectués sur ma terrasse.&nbsp;»</p><cite>Laurence L., avis Google</cite></blockquote>
         <a class="lnk" href="#devis" data-type="Terrasse">Un devis pour ma terrasse<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </article>
 
-    <article class="sf__b sf__b--r" id="sf-murs">
-      <figure class="sf__img reveal"><img src="img/svc-murets-1200.webp" srcset="img/svc-murets-700.webp 700w, img/svc-murets-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 44vw" width="1200" height="1500" alt="Mur de clôture neuf, base en pierre et enduit couleur sable, avec un portail en fer forgé" loading="lazy" decoding="async"></figure>
+    <article class="sf__b sf__b--r">
+      <figure class="sf__img"><img src="img/chantier-soutenement-1000.webp" srcset="img/chantier-soutenement-600.webp 600w, img/chantier-soutenement-1000.webp 1000w" sizes="(max-width: 900px) 100vw, 40vw" width="1000" height="1250" alt="Mur en blocs béton monté sur un terrain en pente, avec le coffrage d'un escalier, par Constantin Construction" loading="lazy" decoding="async"></figure>
       <div class="sf__txt">
-        <h3>Murs, clôtures <em>&amp; murets</em></h3>
-        <p>Murets de jardin ou sur rue, piliers de portail, clôtures, enduits et chaperons&nbsp;: des limites nettes et durables autour de votre maison.</p>
+        <span class="sf__n" aria-hidden="true">Murs</span>
+        <h3>Murs, clôtures &amp; murets</h3>
+        <p>Murets de jardin ou sur rue, murs en blocs, piliers de portail, clôtures, enduits et chaperons&nbsp;: des limites nettes et durables autour de votre maison.</p>
         <blockquote class="sf__q"><p>«&nbsp;…un petit travail de maçonnerie sur une clôture, en tout cas travail rapide.&nbsp;»</p><cite>Gérald B., avis Google</cite></blockquote>
         <a class="lnk" href="#devis" data-type="Mur / clôture / muret">Un devis pour mon mur<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
     </article>
 
-    <article class="sf__b" id="sf-gros-oeuvre">
-      <figure class="sf__img reveal"><img src="img/svc-grosoeuvre-1200.webp" srcset="img/svc-grosoeuvre-700.webp 700w, img/svc-grosoeuvre-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 44vw" width="1200" height="1500" alt="Chantier de gros œuvre sur une maison en pierre : murs en blocs béton, linteau, échafaudage" loading="lazy" decoding="async"></figure>
+    <article class="sf__b">
+      <figure class="sf__img"><img src="img/chantier-murs-1000.webp" srcset="img/chantier-murs-600.webp 600w, img/chantier-murs-1000.webp 1000w" sizes="(max-width: 900px) 100vw, 40vw" width="1000" height="1250" alt="Gros œuvre sur un terrain en pente dominant la ville : murs en blocs béton, par Constantin Construction" loading="lazy" decoding="async"></figure>
       <div class="sf__txt">
-        <h3>Gros œuvre <em>&amp; rénovation</em></h3>
+        <span class="sf__n" aria-hidden="true">Gros œuvre</span>
+        <h3>Gros œuvre &amp; rénovation</h3>
         <p>Murs porteurs, reprises de structure, rénovation lourde&nbsp;: les chantiers de fond, ceux qui demandent une vraie équipe et de la méthode.</p>
         <blockquote class="sf__q"><p>«&nbsp;De gros travaux de fond réalisés chez moi.&nbsp;»</p><cite>Xavier M., avis Google</cite></blockquote>
         <a class="lnk" href="#devis" data-type="Gros œuvre / rénovation">Un devis pour mes travaux<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -159,7 +169,7 @@
 <section class="ba" id="avant-apres" aria-labelledby="t-ba">
   <div class="wrap ba__grid">
     <div class="ba__head">
-      <h2 id="t-ba" class="sec-t">Avant, <em>après.</em></h2>
+      <h2 id="t-ba" class="sec-t">Avant, après.</h2>
       <p>Glissez le curseur pour voir la transformation.</p>
       <div class="ba__tabs" role="tablist" aria-label="Choisir un chantier">
         <button role="tab" aria-selected="true" data-i="0">Mur de soutènement</button>
@@ -190,13 +200,12 @@
     </div>
     <!-- Photos réelles : fiche Google de Constantin Construction (étalonnées) -->
     <ul class="gal" id="gal">
-      <li class="g g--1"><button class="g__b" data-full="img/chantier-dalle-1600.webp"><img src="img/chantier-dalle-1600.webp" srcset="img/chantier-dalle-900.webp 900w, img/chantier-dalle-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 62vw" width="1600" height="1067" alt="Dalle béton neuve coulée le long d'une maison, vue sur les collines" loading="lazy" decoding="async"></button><p>Dalle béton le long de la maison</p></li>
+      <li class="g g--1"><button class="g__b" data-full="img/chantier-terrasse-beton-1600.webp"><img src="img/chantier-terrasse-beton-1600.webp" srcset="img/chantier-terrasse-beton-900.webp 900w, img/chantier-terrasse-beton-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 62vw" width="1600" height="1066" alt="Terrasse béton surélevée devant une maison" loading="lazy" decoding="async"></button><p>Terrasse béton surélevée</p></li>
       <li class="g g--2"><button class="g__b" data-full="img/chantier-escalier-1000.webp"><img src="img/chantier-escalier-600.webp" srcset="img/chantier-escalier-600.webp 600w, img/chantier-escalier-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1250" alt="Escalier extérieur en béton entre deux murs, menant à un portail" loading="lazy" decoding="async"></button><p>Escalier et allée extérieurs</p></li>
-      <li class="g g--3"><button class="g__b" data-full="img/chantier-soutenement-1000.webp"><img src="img/chantier-soutenement-600.webp" srcset="img/chantier-soutenement-600.webp 600w, img/chantier-soutenement-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 36vw" width="1000" height="1250" alt="Mur en blocs béton et coffrage d'un escalier sur un terrain en pente" loading="lazy" decoding="async"></button><p>Mur en blocs et coffrage d'escalier</p></li>
-      <li class="g g--4"><button class="g__b" data-full="img/chantier-terrasse-beton-1600.webp"><img src="img/chantier-terrasse-beton-900.webp" srcset="img/chantier-terrasse-beton-900.webp 900w, img/chantier-terrasse-beton-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" width="1600" height="1066" alt="Terrasse béton surélevée devant une maison, au crépuscule" loading="lazy" decoding="async"></button><p>Terrasse béton surélevée</p></li>
+      <li class="g g--3"><button class="g__b" data-full="img/chantier-piscine-1000.webp"><img src="img/chantier-piscine-600.webp" srcset="img/chantier-piscine-600.webp 600w, img/chantier-piscine-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 36vw" width="1000" height="1250" alt="Terrasse dallée autour d'une piscine" loading="lazy" decoding="async"></button><p>Plage de piscine dallée</p></li>
+      <li class="g g--4"><button class="g__b" data-full="img/chantier-toiture-1600.webp"><img src="img/chantier-toiture-900.webp" srcset="img/chantier-toiture-900.webp 900w, img/chantier-toiture-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" width="1600" height="1066" alt="Toiture en tuiles rouges avec vue sur les collines" loading="lazy" decoding="async"></button><p>Toiture en tuiles</p></li>
       <li class="g g--5"><button class="g__b" data-full="img/chantier-allee-1000.webp"><img src="img/chantier-allee-600.webp" srcset="img/chantier-allee-600.webp 600w, img/chantier-allee-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1250" alt="Allée d'accès jusqu'à une maison aux volets blancs" loading="lazy" decoding="async"></button><p>Allée d'accès jusqu'à la maison</p></li>
-      <li class="g g--6"><button class="g__b" data-full="img/chantier-murs-1000.webp"><img src="img/chantier-murs-600.webp" srcset="img/chantier-murs-600.webp 600w, img/chantier-murs-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1250" alt="Murs en blocs béton montés sur un terrain en pente, vue sur la ville" loading="lazy" decoding="async"></button><p>Murs en blocs sur terrain en pente</p></li>
-      <li class="g g--7"><button class="g__b" data-full="img/chantier-piscine-1000.webp"><img src="img/chantier-piscine-600.webp" srcset="img/chantier-piscine-600.webp 600w, img/chantier-piscine-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1250" alt="Terrasse dallée autour d'une piscine" loading="lazy" decoding="async"></button><p>Plage de piscine dallée</p></li>
+      <li class="g g--6"><button class="g__b" data-full="img/chantier-reprise-mur-1000.webp"><img src="img/chantier-reprise-mur-600.webp" srcset="img/chantier-reprise-mur-600.webp 600w, img/chantier-reprise-mur-1000.webp 1000w" sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1250" alt="Vieux mur en pierre en cours de reprise avec un enduit neuf" loading="lazy" decoding="async"></button><p>Reprise d'un vieux mur en pierre</p></li>
     </ul>
     <div class="gal__more"><button class="btn btn--line" id="more-gal" type="button">Voir tous nos chantiers</button></div>
   </div>
@@ -207,31 +216,31 @@
   <div class="wrap">
     <h2 id="t-frise" class="sec-t">Votre chantier, en quatre temps.</h2>
     <ol class="frise__list" id="frise" style="--p:1">
-      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">1</span><h3>Visite &amp; devis gratuit</h3><p>Nous venons voir votre projet sur place, nous vous conseillons et vous recevez un devis clair, sans engagement.</p></li>
-      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">2</span><h3>Préparation</h3><p>Nous fixons ensemble la date, les matériaux et le déroulé du chantier.</p></li>
-      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">3</span><h3>Chantier</h3><p>Nos équipes arrivent à l'heure et avancent vite. Vous savez toujours où en sont les travaux.</p></li>
-      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">4</span><h3>Nettoyage &amp; réception</h3><p>Nous nettoyons le chantier, puis nous faisons le tour des travaux avec vous.</p></li>
+      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">01</span><h3>Visite &amp; devis gratuit</h3><p>Nous venons voir votre projet sur place, nous vous conseillons et vous recevez un devis clair, sans engagement.</p></li>
+      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">02</span><h3>Préparation</h3><p>Nous fixons ensemble la date, les matériaux et le déroulé du chantier.</p></li>
+      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">03</span><h3>Chantier</h3><p>Nos équipes arrivent à l'heure et avancent vite. Vous savez toujours où en sont les travaux.</p></li>
+      <li class="frise__s is-on"><span class="frise__d" aria-hidden="true"></span><span class="frise__n">04</span><h3>Nettoyage &amp; réception</h3><p>Nous nettoyons le chantier, puis nous faisons le tour des travaux avec vous.</p></li>
     </ol>
   </div>
 </section>
 
-<!-- ============ AVIS (réels, mot pour mot) ============ -->
+<!-- ============ AVIS (réels, mot pour mot) : un avis à la fois pendant le défilement ============ -->
 <section class="rv" id="avis" aria-labelledby="t-avis">
-  <div class="wrap">
-    <div class="rv__head">
-      <h2 id="t-avis" class="sec-t">Ce que disent <em>nos clients.</em></h2>
-      <p class="rv__score"><span class="rv__num">4,8</span><span>sur 5 · 6 avis Google<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Constantin+Construction+52+avenue+des+Cigalons+Marseille" target="_blank" rel="noopener">Voir sur Google</a></span></p>
-    </div>
-    <figure class="rv__main reveal">
-      <blockquote><p>Super travail&nbsp;! Lucas est consciencieux, ponctuel, arrangeant, ses équipes sont très efficaces et font un super boulot&nbsp;! Je recommande vivement.</p></blockquote>
-      <figcaption>Adrien C.</figcaption>
-    </figure>
-    <div class="rv__list">
-      <figure class="rv__q reveal"><blockquote><p>Très contente des travaux effectués sur ma terrasse. Entreprise sérieuse et à l'écoute, ponctuelle. Je recommande.</p></blockquote><figcaption>Laurence L.</figcaption></figure>
-      <figure class="rv__q reveal"><blockquote><p>L'équipe de Lucas est investie, sérieuse et disponible. De gros travaux de fond réalisés chez moi.</p></blockquote><figcaption>Xavier M.</figcaption></figure>
-      <figure class="rv__q reveal"><blockquote><p>Travail sérieux, responsable des travaux sympa et professionnel.</p></blockquote><figcaption>Serge P.</figcaption></figure>
-      <figure class="rv__q reveal"><blockquote><p>Très pro, travail de qualité. On recommande.</p></blockquote><figcaption>LoKayak Cassis</figcaption></figure>
-      <figure class="rv__q reveal"><blockquote><p>Pour moi c'était un petit travail de maçonnerie sur une clôture, en tout cas travail rapide.</p></blockquote><figcaption>Gérald B.</figcaption></figure>
+  <div class="rv__pin">
+    <div class="wrap rv__in">
+      <div class="rv__head">
+        <h2 id="t-avis" class="sec-t">Ce que disent nos clients.</h2>
+        <p class="rv__score"><span class="rv__num"><span data-count="4.8">4,8</span></span><span>sur 5 · 6 avis Google<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Constantin+Construction+52+avenue+des+Cigalons+Marseille" target="_blank" rel="noopener">Voir sur Google</a></span></p>
+      </div>
+      <div class="rv__stage" id="rv">
+        <figure class="rv__item is-on"><blockquote><p>Super travail&nbsp;! Lucas est consciencieux, ponctuel, arrangeant, ses équipes sont très efficaces et font un super boulot&nbsp;! Je recommande vivement.</p></blockquote><figcaption>Adrien C.</figcaption></figure>
+        <figure class="rv__item"><blockquote><p>Très contente des travaux effectués sur ma terrasse. Entreprise sérieuse et à l'écoute, ponctuelle. Je recommande.</p></blockquote><figcaption>Laurence L.</figcaption></figure>
+        <figure class="rv__item"><blockquote><p>L'équipe de Lucas est investie, sérieuse et disponible. De gros travaux de fond réalisés chez moi.</p></blockquote><figcaption>Xavier M.</figcaption></figure>
+        <figure class="rv__item"><blockquote><p>Travail sérieux, responsable des travaux sympa et professionnel.</p></blockquote><figcaption>Serge P.</figcaption></figure>
+        <figure class="rv__item"><blockquote><p>Très pro, travail de qualité. On recommande.</p></blockquote><figcaption>LoKayak Cassis</figcaption></figure>
+        <figure class="rv__item"><blockquote><p>Pour moi c'était un petit travail de maçonnerie sur une clôture, en tout cas travail rapide.</p></blockquote><figcaption>Gérald B.</figcaption></figure>
+      </div>
+      <div class="rv__nav" aria-hidden="true"><span class="rv__count"><b id="rv-i">01</b> / 06</span><span class="rv__bar"><i id="rv-bar"></i></span></div>
     </div>
   </div>
 </section>
@@ -286,7 +295,7 @@
         </div>
         <div class="f">
           <label for="f-msg">Votre projet en quelques mots</label>
-          <textarea id="f-msg" name="message" rows="3" placeholder="Ex. : refaire la terrasse derrière la maison, environ 25&nbsp;m², en dalles de pierre…"></textarea>
+          <textarea id="f-msg" name="message" rows="3" placeholder="Ex. : refaire la terrasse derrière la maison, environ 25&nbsp;m²…"></textarea>
         </div>
         <div class="f">
           <span class="f__lab" id="f-ph-l">Photos (facultatif)</span>
@@ -350,7 +359,7 @@
 <!-- ============ PIED DE PAGE ============ -->
 <footer class="foot">
   <div class="wrap">
-    <p class="foot__mark" translate="no">Constantin <em>Construction</em></p>
+    <p class="foot__mark" translate="no"><span>Constantin</span> <span>Construction</span></p>
     <div class="foot__grid">
       <p class="foot__about">Maçon à Marseille et alentours&nbsp;: terrasses, murs, clôtures et murets, gros œuvre et rénovation.<br><span class="star" aria-hidden="true">★</span> 4,8 sur Google · 6 avis</p>
       <div>
@@ -400,6 +409,6 @@
   <button class="lb__nav lb__next" type="button" aria-label="Photo suivante">›</button>
 </dialog>
 
-<script src="main.js?v=2" defer></script>
+<script src="main.js?v=3" defer></script>
 </body>
 </html>
