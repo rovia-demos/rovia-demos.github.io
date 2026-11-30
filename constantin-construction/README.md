@@ -1,6 +1,6 @@
 # Constantin Construction : maquette
 
-Maquette du site de Constantin Construction (Lucas, maçon, Marseille 12e). Version 3 (typo condensée, animations, photos réelles).
+Maquette du site de Constantin Construction (Lucas, maçon, Marseille 12e). Version 4 (typo et premier écran sur le modèle des Brutes de Décoffrage, animations, photos réelles).
 En ligne : https://rovia-demos.github.io/constantin-construction/
 
 Site statique (HTML / CSS / JS), police hébergée dans le site (Archivo), aucune requête externe.
