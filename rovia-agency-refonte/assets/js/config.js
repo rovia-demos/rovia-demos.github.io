@@ -4,8 +4,6 @@
    pensez à les garder identiques si vous changez quelque chose ici.)
    ========================================================================== */
 window.ROVIA = {
-  /* Prix du site tout compris, en euros. */
-  prixSite: 1000,
 
   /* Délais affichés dans la FAQ et après l'envoi du formulaire. */
   delaiMaquette: "48 h",
